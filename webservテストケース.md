@@ -44,7 +44,32 @@ Mandatory Part
 - [ ] 
 
 # CGI Test
-- [ ] 
+## Response Parse
+- [ ] Document Response (Statusヘッダなし)
+- [ ] Document Response (Status: 200)
+- [ ] Document Response (Status: 200以外)
+- [ ] Document Response (bodyが空)
+- [ ] Local Redirect
+- [ ] Client Redirect (bodyなし, Statusなし)
+- [ ] Client Redirect (Statusあり、Content-Typeあり、bodyなし)
+- [ ] Client Redirect (bodyなし、Status 302)
+- [ ] Client Redirect (bodyなし、Status 302以外)
+- [ ] Client Redirect (bodyあり、Status 302)
+- [ ] Client Redirect (bodyあり、Status 302以外)
+- [ ] Response Error (レスポンスが空)
+- [ ] Response Error (LocationがNULL)
+- [ ] Response Error (Locationが相対パスなど)
+- [ ] Response Error (Location重複)
+- [ ] Response Error (Content-Type重複)
+- [ ] Response Error (Status重複)
+- [ ] Response Error (ヘッダなし + bodyあり)
+- [ ] Response Error (Statusヘッダ + Content-Typeなし + bodyあり)
+- [ ] Response Error (Document Response + 空行なし)
+- [ ] Response Error (Local Redirect + Statusヘッダ)
+- [ ] Response Error (Local Redirect + Content-Typeヘッダ)
+- [ ] Response Error (Local Redirect + body)
+- [ ] Response Error (Client Redirect + body + Content-Typeなし)
+- [ ] Response Error (Client Redirect + body + Statusなし)
 
 # Redirect Test
 - [ ] Redirectがループしており、CGIがClient Redirect Responseを返すとき(基本的にはクライアントが対応するべき問題なので、特に何もする必要はないかも)
