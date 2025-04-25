@@ -45,6 +45,10 @@ Mandatory Part
 # CGI Test
 - [ ] 
 
+# Redirect Test
+- [ ] Redirectがループしており、CGIがClient Redirect Responseを返すとき(基本的にはクライアントが対応するべき問題なので、特に何もする必要はないかも)
+- [ ] Redirectがループしており、CGIがLocal Redirect Responseを返すとき
+
 ---
 
 Bonus Part
@@ -57,9 +61,7 @@ Bonus Part
 
 ---
 
-# Crazy Test (?)
-- [ ] Redirectがループしており、CGIがClient Redirect Responseを返すとき(基本的にはクライアントが対応するべき問題なので、特に何もする必要はないかも)
-- [ ] Redirectがループしており、CGIがLocal Redirect Responseを返すとき
-
+# Crazy Test
+- [ ] 
 
 
