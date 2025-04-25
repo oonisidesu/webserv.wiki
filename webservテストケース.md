@@ -49,6 +49,9 @@ Mandatory Part
 - [ ] Redirectがループしており、CGIがClient Redirect Responseを返すとき(基本的にはクライアントが対応するべき問題なので、特に何もする必要はないかも)
 - [ ] Redirectがループしており、CGIがLocal Redirect Responseを返すとき
 
+# Leaks
+- [ ] 上記のテストをメモリやファイルディスクリプタのリークを調べながら実行する
+
 ---
 
 Bonus Part
