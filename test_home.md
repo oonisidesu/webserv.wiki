@@ -10,13 +10,7 @@ Mandatory Part
 - [ ] エラーや警告なしにコンパイルすることができる
 
 # Makefile
-- [ ] 変数`NAME`が存在する
-- [ ] 実行ファイルの名前が指定通りになっている(webserv)
-- [ ] ソースファイルの名前が明示的に示されている
-- [ ] コンパイラは`c++`になっている
-- [ ] C++98を使っている
-- [ ] サブジェクトに指定された必須のコンパイルオプションを使っている(`-Wall -Wextra -Werror`)
-- [ ] ターゲット`all`、`clean`、`fclean`、`re`が存在しており、適切な処理が設定されている
+- [ ] [test_Makefile](https://github.com/oonisidesu/webserv/wiki/test_Makefile)
 
 # Basic Test
 - [ ] 適切な設定ファイルを用いて`./webserv configuration_file`と実行すると、webservが起動する
