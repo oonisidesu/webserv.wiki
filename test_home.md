@@ -81,7 +81,7 @@ Mandatory Part
 - [ ] Opera
 - [ ] Brave
 - [ ] Vivaldi
-- [ ] Tor Browser
+- [ ] Tor Browser (cannot connect to localhost by default)
 ## Lightweight / Niche Browsers
 - [ ] Midori
 - [ ] Falkon (Linux/Windows)
