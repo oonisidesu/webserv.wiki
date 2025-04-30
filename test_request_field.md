@@ -1,4 +1,4 @@
-### 基本的なHTTPヘッダーテスト
+### ヘッダーテスト
 - 有効なHost、Content-Type、Content-Length等の基本ヘッダーテスト
 - 無効なヘッダー形式のテスト
 
