@@ -25,7 +25,7 @@ Mandatory Part
 
 # Request Test
 ## Parse Test
-- [ ] 
+- [ ] [test_request_requestline](https://github.com/oonisidesu/webserv/wiki/test_request_requestline)
 
 # Methods Test
 ## GET Test
