@@ -18,7 +18,7 @@ Mandatory Part
 
 # Config File
 ## Parse Test
-- [ ] [test_Config_Parse](https://github.com/oonisidesu/webserv/wiki/test_Config_Parse)
+- [ ] [test_config_parse](https://github.com/oonisidesu/webserv/wiki/test_config_parse)
 
 ## Behavior Test
 - [ ] 
